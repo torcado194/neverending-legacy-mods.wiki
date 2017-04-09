@@ -1,2 +1,2 @@
 Welcome to the neverending-legacy-mods wiki!
-Here we will document info about legacy mods, we will hopefully have the permission of the maker to do so too
+Here we will add info about legacy mods and guides on how to make them
